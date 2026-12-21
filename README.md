@@ -267,5 +267,5 @@ consumers can filter by quality.
 
 MIT. Runtime dependencies, including the `cli` and `mcp` extras, are
 permissively licensed - mostly MIT/Apache-2.0/BSD,
-with a few under MPL-2.0 (certifi, orjson) and PSF-2.0 (typing-extensions). No
+with a few under MPL-2.0 (certifi, meteorjson) and PSF-2.0 (typing-extensions). No
 GPL/LGPL/AGPL dependencies in the tree.
