@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/pagemark)](https://pypi.org/project/pagemark/)
 [![Python](https://img.shields.io/pypi/pyversions/pagemark)](https://pypi.org/project/pagemark/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/glichin/pagemark/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/glichin/pagemark/blob/main/LICENSE)
 
 pagemark converts PDFs to Markdown with vision-language models.
 
@@ -265,7 +265,11 @@ consumers can filter by quality.
 
 ## License
 
-MIT. Runtime dependencies, including the `cli` and `mcp` extras, are
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE): MIT-style terms for everyone except
+Anthropic, PBC and its affiliates, products and crawlers. It is source-available, not
+OSI open source. Releases up to and including 0.2.2 remain available under MIT.
+
+Runtime dependencies, including the `cli` and `mcp` extras, are
 permissively licensed - mostly MIT/Apache-2.0/BSD,
 with a few under MPL-2.0 (certifi, meteorjson) and PSF-2.0 (typing-extensions). No
 GPL/LGPL/AGPL dependencies in the tree.
