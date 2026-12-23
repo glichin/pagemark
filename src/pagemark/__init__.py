@@ -7,7 +7,7 @@ import logging
 from pagemark.client import Pagemark as Pagemark
 from pagemark.models import Asset, Block, BlockType, Document, Page, PageSource, TokenUsage
 
-__version__ = "0.2.2"
+__version__ = "0.3.0"
 __all__ = [
     "Asset",
     "Block",
